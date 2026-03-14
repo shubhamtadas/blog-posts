@@ -1,0 +1,18 @@
+.welcome {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  padding: 2rem;
+}
+.welcome h2 {
+  font-size: 2rem;
+  color: #282c34;
+  margin-bottom: 1rem;
+}
+.welcome p {
+  font-size: 1.1rem;
+  color: #555;
+}
